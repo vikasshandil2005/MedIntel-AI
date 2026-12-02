@@ -1,0 +1,354 @@
+/* =========================================
+   REPORT DETAILS PAGE
+========================================= */
+
+.details-page {
+  min-height: 100vh;
+  background: #f5f9fc;
+  padding: 50px 7%;
+  box-sizing: border-box;
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+.details-header {
+  max-width: 1100px;
+  margin: 0 auto 35px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  gap: 30px;
+}
+
+.details-label {
+  margin: 0;
+
+  color: #078dcc;
+
+  font-size: 14px;
+  font-weight: 700;
+
+  letter-spacing: 2px;
+}
+
+.details-header h1 {
+  margin: 8px 0 10px;
+
+  color: #17324d;
+
+  font-size: 38px;
+}
+
+.details-header p {
+  color: #607080;
+
+  font-size: 17px;
+}
+
+
+/* =========================================
+   BACK BUTTON
+========================================= */
+
+.back-button {
+  border: none;
+
+  background: #078dcc;
+  color: white;
+
+  padding: 13px 22px;
+
+  border-radius: 8px;
+
+  font-size: 15px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  white-space: nowrap;
+}
+
+.back-button:hover {
+  background: #056fa3;
+}
+
+
+/* =========================================
+   MAIN CONTAINER
+========================================= */
+
+.details-container {
+  max-width: 1100px;
+
+  margin: 0 auto;
+
+  background: white;
+
+  padding: 30px;
+
+  border-radius: 16px;
+
+  box-shadow:
+    0 8px 30px rgba(30, 60, 90, 0.08);
+}
+
+
+/* =========================================
+   FILE INFORMATION
+========================================= */
+
+.file-info {
+  display: flex;
+
+  align-items: center;
+
+  gap: 20px;
+
+  padding-bottom: 25px;
+
+  border-bottom: 1px solid #e5edf3;
+}
+
+.file-icon {
+  width: 65px;
+  height: 65px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+
+  background: #eef8fc;
+
+  border-radius: 14px;
+
+  font-size: 32px;
+}
+
+.file-info h2 {
+  margin: 0 0 8px;
+
+  color: #17324d;
+
+  font-size: 21px;
+
+  word-break: break-word;
+}
+
+.file-info p {
+  margin: 4px 0;
+
+  color: #71808d;
+
+  font-size: 14px;
+}
+
+
+/* =========================================
+   ANALYSIS SECTION
+========================================= */
+
+.analysis-section {
+  margin-top: 28px;
+}
+
+.section-title {
+  color: #17324d;
+
+  font-size: 21px;
+
+  font-weight: 700;
+
+  margin-bottom: 15px;
+}
+
+.analysis-content {
+  background: #f8fbfd;
+
+  border: 1px solid #e1ebf1;
+
+  border-radius: 10px;
+
+  padding: 22px;
+
+  color: #34495e;
+
+  font-size: 16px;
+
+  line-height: 1.7;
+
+  white-space: pre-wrap;
+
+  word-break: break-word;
+}
+
+
+/* =========================================
+   EXTRACTED TEXT
+========================================= */
+
+.extracted-text {
+  background: #fafafa;
+
+  border: 1px solid #e5e5e5;
+
+  border-radius: 10px;
+
+  padding: 20px;
+
+  color: #555;
+
+  font-size: 14px;
+
+  line-height: 1.7;
+
+  white-space: pre-wrap;
+
+  max-height: 400px;
+
+  overflow-y: auto;
+}
+
+
+/* =========================================
+   DISCLAIMER
+========================================= */
+
+.disclaimer {
+  margin-top: 30px;
+
+  padding: 18px 20px;
+
+  background: #fff8e8;
+
+  border-left: 4px solid #f0ad4e;
+
+  border-radius: 8px;
+
+  color: #6b5a35;
+
+  line-height: 1.6;
+}
+
+.disclaimer p {
+  margin: 6px 0 0;
+}
+
+
+/* =========================================
+   LOADING / ERROR
+========================================= */
+
+.details-message {
+  max-width: 600px;
+
+  margin: 100px auto;
+
+  background: white;
+
+  padding: 45px 30px;
+
+  border-radius: 16px;
+
+  text-align: center;
+
+  box-shadow:
+    0 8px 30px rgba(30, 60, 90, 0.08);
+}
+
+.details-icon {
+  font-size: 45px;
+
+  margin-bottom: 15px;
+}
+
+.details-message h2 {
+  color: #17324d;
+
+  margin: 10px 0;
+}
+
+.details-message p {
+  color: #71808d;
+}
+
+.details-message button {
+  margin-top: 15px;
+
+  border: none;
+
+  background: #078dcc;
+
+  color: white;
+
+  padding: 12px 20px;
+
+  border-radius: 8px;
+
+  cursor: pointer;
+
+  font-weight: 600;
+}
+
+.details-message.error {
+  border-top: 4px solid #e74c3c;
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 768px) {
+
+  .details-page {
+    padding: 30px 20px;
+  }
+
+  .details-header {
+    flex-direction: column;
+
+    align-items: flex-start;
+  }
+
+  .details-header h1 {
+    font-size: 30px;
+  }
+
+  .back-button {
+    width: 100%;
+  }
+
+  .details-container {
+    padding: 20px;
+  }
+
+  .file-info {
+    align-items: flex-start;
+  }
+
+}
+
+
+@media (max-width: 480px) {
+
+  .details-header h1 {
+    font-size: 26px;
+  }
+
+  .file-info {
+    flex-direction: column;
+  }
+
+  .analysis-content {
+    padding: 16px;
+
+    font-size: 15px;
+  }
+
+}
